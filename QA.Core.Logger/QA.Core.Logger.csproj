@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-    <Version>3.6.1</Version>
+    <Version>3.6.2-beta</Version>
     <Authors>Nickolay Karlov</Authors>
     <Company>Quantum Art</Company>
     <Product>QA.Core</Product>
@@ -15,11 +15,11 @@
     <PackageTags>Core DPC Logger</PackageTags>
     <AssemblyVersion>3.6.0.0</AssemblyVersion>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    
+
   </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="log4net" Version="2.0.15" PrivateAssets="None" />
+      <PackageReference Include="log4net" Version="3.3.1" PrivateAssets="None" />
       <PackageReference Include="NLog" Version="4.7.15" PrivateAssets="None" />
     </ItemGroup>
 

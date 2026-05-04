@@ -2,7 +2,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFrameworks>net471;netstandard2.1</TargetFrameworks>
-    <Version>3.6.1</Version>
+    <Version>3.6.2-beta</Version>
     <Authors>Nickolay Karlov</Authors>
     <Company>Quantum Art</Company>
     <Product>QA.Core</Product>
@@ -30,7 +30,6 @@
   <ItemGroup>
     <PackageReference Include="System.Reflection.Emit" Version="4.7.0" PrivateAssets="None" />
     <PackageReference Include="System.Runtime.Caching" Version="4.7.0" PrivateAssets="None" />
-    <PackageReference Include="AutoMapper" Version="8.0.0" PrivateAssets="None" />
     <PackageReference Include="Unity" Version="5.11.10" PrivateAssets="None" />
     <PackageReference Include="Unity.Abstractions" Version="5.11.7" PrivateAssets="None" />
     <PackageReference Include="Unity.Configuration" Version="5.11.2" />
