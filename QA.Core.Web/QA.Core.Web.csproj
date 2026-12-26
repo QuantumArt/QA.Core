@@ -2,13 +2,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net471</TargetFramework>
-    <Version>3.6.2</Version>
+    <Version>3.6.3</Version>
     <Authors>Nickolay Karlov</Authors>
     <Company>Quantum Art</Company>
     <Product>QA.Core</Product>
     <Description>QA.Core.Web for DPC</Description>
     <Copyright>Copyright © 2007-2025 Quantum Art</Copyright>
-    <PackageReleaseNotes>Update to .net standard.</PackageReleaseNotes>
+    <PackageReleaseNotes>Security updates: patched dependencies.</PackageReleaseNotes>
     <PackageLicense>MPL2.0</PackageLicense>
     <PackageProjectUrl>https://github.com/QuantumArt/QA.Core</PackageProjectUrl>
     <RepositoryUrl>https://github.com/QuantumArt/QA.Core</RepositoryUrl>
